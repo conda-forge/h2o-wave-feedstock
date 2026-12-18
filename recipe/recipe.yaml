@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: h2o-wave
-  version: "1.8.19"
+  version: "1.9.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/h2oai/wave/archive/v${{ version }}.tar.gz
-  sha256: 25bba3f67c88a5938f21429f6f8208c9cea6b29223c9aa976ed97d9c9bccafb5
+  sha256: 1078562a5f32494564fe5427130519ae5998f16fd367318685506032ead8ed48
 
 build:
   number: 0
